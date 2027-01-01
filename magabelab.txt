@@ -62,3 +62,4 @@ S|system|-
 S|show-splash-screen|-
 S|splash-image-url|-
 S|show-image-after-sro|-
+AD|1|com.magabelab.matokeo.ya.darasa.la.nne|REGION|https://raw.githubusercontent.com/Emagabe/magabelab-config/main/ads/img-1798818689134.jpg|#|1|0.4|bottom
