@@ -70,6 +70,6 @@ AD|0|com.magabelab.matokeo.ya.darasa.la.nne,com.magabe.n3cta.matokeo.ya.darasa.l
 S|ads-imported|1
 S|rotate-ads|1
 S|rotate-image-1|https://raw.githubusercontent.com/Emagabe/magabelab-config/main/ads/img-1798851886432.png
-S|rotate-image-2|https://raw.githubusercontent.com/Emagabe/magabelab-config/main/ads/img-1798851902653.png
+S|rotate-image-2|https://raw.githubusercontent.com/Emagabe/magabelab-config/main/ads/img-1798852119803.png
 S|rotate-position|bottom
-S|rotate-height|0.6
+S|rotate-height|0.3
