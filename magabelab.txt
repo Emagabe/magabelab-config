@@ -55,7 +55,7 @@ L|Kiashiria 6|loader6.gif
 L|Kiashiria 7|loader7.gif
 L|Kiashiria 8|loader8.gif
 S|data-reset|02/01/2027
-S|auto-menu-update|1
+S|auto-menu-update|0
 S|share-dialog-image|-
 S|utalii|0
 S|system|-
