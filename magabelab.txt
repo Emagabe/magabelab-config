@@ -69,7 +69,6 @@ AD|0|com.magabelab.matokeo.ya.darasa.la.nne,com.magabe.n3cta.matokeo.ya.darasa.l
 AD|0|com.magabelab.matokeo.ya.darasa.la.nne|MENU|https://raw.githubusercontent.com/magabe26/mgb/master/Ads/jaridalaelimu.png|#mambo|1|0.8|top
 AD|0|com.magabelab.matokeo.ya.darasa.la.nne|SFNA|https://raw.githubusercontent.com/magabe26/mgb/master/tangaza2.gif|#showAdvertiseWithUsDialog|0.85|0.40|middle
 AD|0|com.magabelab.matokeo.ya.darasa.la.nne|SFNA|https://raw.githubusercontent.com/magabe26/mgb/master/DoctorMagic.gif|#openurl;https://play.google.com/store/apps/details?id=com.magabelab.doctormagic|0.85|0.20|bottom
-AD|0|com.magabelab.matokeo.ya.darasa.la.nne|SFNA|https://raw.githubusercontent.com/magabe26/mgb/master/Ads/faulu.gif|#|1|0.14|bottom
 AD|0|com.magabelab.matokeo.ya.darasa.la.nne,com.magabe.n3cta.matokeo.ya.darasa.la.saba|REGION|https://raw.githubusercontent.com/magabe26/mgb/master/form6.gif|#openurl;https://play.google.com/store/apps/details?id=com.magabelab.matokeo.ya.kidato.cha.sita|0.85|0.18|bottom
 AD|0|com.magabelab.matokeo.ya.darasa.la.nne,com.magabe.n3cta.matokeo.ya.darasa.la.saba|REGION|https://raw.githubusercontent.com/magabe26/mgb/master/tangaza2.gif|#showAdvertiseWithUsDialog|0.85|0.40|bottom
 AD|0|com.magabelab.matokeo.ya.darasa.la.nne,com.magabe.n3cta.matokeo.ya.darasa.la.saba|REGION|https://raw.githubusercontent.com/magabe26/mgb/master/magabelab1.gif|#visitMagabeLab|0.85|0.20|bottom
