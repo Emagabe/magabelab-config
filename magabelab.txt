@@ -10,7 +10,7 @@ V|com.magabelab.matokeo.ya.kidato.cha.nne|1.9
 V|com.magabelab.matokeo.ya.kidato.cha.sita|1.9
 AD|1|*|MENU|https://raw.githubusercontent.com/magabe26/mgb/refs/heads/master/Ads/sikukuu-2027-maridadi.gif|#|1|0.48|top
 AD|1|com.magabelab.matokeo.ya.darasa.la.nne,com.magabe.n3cta.matokeo.ya.darasa.la.saba|MENU|https://raw.githubusercontent.com/magabe26/mgb/master/Ads/magabelab-728x90.gif|#openurl;https://magabelab-tz.web.app/|1|0.1|middle
-AD|1|com.magabelab.matokeo.ya.darasa.la.nne|SFNA|https://raw.githubusercontent.com/magabe26/mgb/master/Ads/vyura-tangazo-v2.gif|#openurl;https://play.google.com/store/apps/details?id=com.magabelab.vyura|1|0.4|bottom
+AD|1|*|DISTRICT|https://raw.githubusercontent.com/magabe26/mgb/master/Ads/vyura-tangazo-v2.gif|#openurl;https://play.google.com/store/apps/details?id=com.magabelab.vyura|1|0.4|top
 AD|0|*|REGION|https://raw.githubusercontent.com/magabe26/mgb/master/Ads/kadi-ad-banner.gif|#openurl;https://play.google.com/store/apps/details?id=com.magabelab.kadi|1|0.14|bottom
 AD|1|com.magabelab.matokeo.ya.darasa.la.nne,com.magabe.n3cta.matokeo.ya.darasa.la.saba|HISTORY|https://raw.githubusercontent.com/magabe26/mgb/master/Ads/kadi-ad-box.gif|#openurl;https://play.google.com/store/apps/details?id=com.magabelab.kadi|1|0.68|top
 AD|1|com.magabelab.matokeo.ya.darasa.la.nne,com.magabe.n3cta.matokeo.ya.darasa.la.saba|HISTORY|https://raw.githubusercontent.com/magabe26/mgb/master/Ads/tujifunze-sayansi.png|#showGoogleAd|1|0.8|middle
