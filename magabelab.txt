@@ -48,7 +48,7 @@ L|Default|-
 L|Opopa|loader2.gif
 L|Mida|loader3.gif
 L|Mtambo|loader4.gif
-L|TikTak|loader5.gif
+L|Nyaka|loader5.gif
 L|Mwendo|loader6.gif
 L|Shangwe|loader7.gif
 S|data-reset|02/01/2027
