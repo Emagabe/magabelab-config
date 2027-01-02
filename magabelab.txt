@@ -50,7 +50,6 @@ L|Kiashiria 1|loader2.gif
 L|Kiashiria 2|loader3.gif
 L|Kiashiria 3|loader4.gif
 L|Kiashiria 4|loader5.gif
-L|Tafadhali Subiri|TafadhaliSubiri.gif
 L|Kiashiria 6|loader6.gif
 L|Kiashiria 7|loader7.gif
 S|data-reset|02/01/2027
