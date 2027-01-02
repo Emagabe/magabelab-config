@@ -59,7 +59,7 @@ S|auto-menu-update|0
 S|share-dialog-image|-
 S|utalii|0
 S|system|-
-S|show-splash-screen|0
+S|show-splash-screen|1
 S|splash-image-url|-
 S|show-image-after-sro|#imageDialog;https://raw.githubusercontent.com/magabe26/mgb/refs/heads/master/Ads/vyura-tangazo-close-btn-540x960.gif;#;0.9;0.6;10=0
 AD|0|*|MENU|https://raw.githubusercontent.com/magabe26/mgb/master/Ads/hide-navigation-buttons-3.gif|#|1|0.5|bottom
