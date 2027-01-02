@@ -89,3 +89,4 @@ S|loading-featured-2|https://raw.githubusercontent.com/Emagabe/magabelab-config/
 S|loading-apps-2|com.magabelab.matokeo.ya.kidato.cha.pili,com.magabelab.matokeo.ya.kidato.cha.nne,com.magabelab.matokeo.ya.kidato.cha.sita,com.magabelab.matokeo.kidato.cha4na6,com.magabelab.matokeo.dsee,com.magabelab.matokeo.gatce,com.magabelab.matokeo.gatscce
 AD|1|*|REGION|https://raw.githubusercontent.com/Emagabe/magabelab-config/main/ads/img-1798868941497.png|#openurl;https://play.google.com/store/apps/details?id=com.magabelab.daftari|1|0.3|middle
 AD|1|*|DISTRICT|https://raw.githubusercontent.com/Emagabe/magabelab-config/main/ads/img-1798869526348.png|#openurl;https://play.google.com/store/apps/details?id=com.magabelab.nyumbayangu|1|0.3|middle
+AD|1|*|MENU|https://raw.githubusercontent.com/Emagabe/magabelab-config/main/ads/img-1798869645776.png|#openurl;https://play.google.com/store/apps/details?id=com.magabelab.kuku|1|0.3|bottom
