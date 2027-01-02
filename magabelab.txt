@@ -74,4 +74,4 @@ S|rotate-image-2|https://raw.githubusercontent.com/Emagabe/magabelab-config/main
 S|rotate-position|bottom
 S|rotate-height|0.3
 S|system-mode|1
-S|safari-channel-mode|1
+S|safari-channel-mode|0
