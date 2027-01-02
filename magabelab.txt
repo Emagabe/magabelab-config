@@ -84,3 +84,4 @@ S|loading-force|0
 S|loading-apps|*
 S|loading-default|-
 L|Tafadhali subiri|https://raw.githubusercontent.com/Emagabe/magabelab-config/main/ads/img-1798866727501.gif
+L|Please wait|https://raw.githubusercontent.com/Emagabe/magabelab-config/main/ads/img-1798866749648.gif
