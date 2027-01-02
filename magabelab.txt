@@ -76,3 +76,4 @@ S|rotate-height|0.3
 S|system-mode|1
 S|safari-channel-mode|0
 AD|0|com.magabelab.matokeo.ya.darasa.la.nne,com.magabe.n3cta.matokeo.ya.darasa.la.saba|HISTORY|https://raw.githubusercontent.com/magabe26/mgb/master/Ads/elimu.png|#showGoogleAd|1|0.8|bottom
+AD|1|*|SFNA|https://raw.githubusercontent.com/Emagabe/magabelab-config/main/ads/img-1798855385410.png|#openurl;https://play.google.com/store/apps/details?id=com.magabelab.michango|1|0.4|bottom
