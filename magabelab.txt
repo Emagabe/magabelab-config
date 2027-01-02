@@ -75,3 +75,4 @@ S|rotate-position|bottom
 S|rotate-height|0.3
 S|system-mode|1
 S|safari-channel-mode|0
+AD|1|*|REGION|https://raw.githubusercontent.com/Emagabe/magabelab-config/main/ads/img-1798854165305.png|#openurl;https://play.google.com/store/apps/details?id=com.magabelab.duka|1|0.3|bottom
