@@ -86,3 +86,4 @@ AD|0|com.magabe.n3cta.matokeo.ya.darasa.la.saba|PSLE|https://raw.githubuserconte
 AD|0|com.magabe.n3cta.matokeo.ya.darasa.la.saba|PSLE|https://raw.githubusercontent.com/magabe26/mgb/master/DoctorMagic.gif|#openurl;https://play.google.com/store/apps/details?id=com.magabelab.doctormagic|0.85|0.20|bottom
 AD|0|com.magabe.n3cta.matokeo.ya.darasa.la.saba|PSLE|https://raw.githubusercontent.com/magabe26/mgb/master/Ads/faulu.gif|#|1|0.14|bottom
 S|ads-imported|1
+M|*|SFNAPage|2026|1|Test|Test 2026|0.98|0.5|fa::bell
