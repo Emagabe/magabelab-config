@@ -58,7 +58,7 @@ S|utalii|1
 S|system|1
 S|show-splash-screen|1
 S|splash-image-url|-
-S|show-image-after-sro|#imageDialog;https://raw.githubusercontent.com/magabe26/mgb/refs/heads/master/Ads/vyura-tangazo-close-btn-540x960.gif;#;0.9;0.6;10=1
+S|show-image-after-sro|#imageDialog;https://raw.githubusercontent.com/Emagabe/magabelab-config/main/ads/img-1798851886432.png;#;0.9;0.4;10=1
 AD|0|*|MENU|https://raw.githubusercontent.com/magabe26/mgb/master/Ads/hide-navigation-buttons-3.gif|#|1|0.5|bottom
 AD|0|*|REGION|https://raw.githubusercontent.com/magabe26/mgb/master/Ads/jaridalaelimu.png|#mambo|1|0.8|top
 AD|0|com.magabelab.matokeo.ya.darasa.la.nne,com.magabe.n3cta.matokeo.ya.darasa.la.saba|HISTORY|https://raw.githubusercontent.com/magabe26/mgb/master/Ads/sayansi-3.png|#showGoogleAd|1|0.8|top
