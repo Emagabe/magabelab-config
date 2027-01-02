@@ -73,3 +73,4 @@ S|rotate-image-1|https://raw.githubusercontent.com/Emagabe/magabelab-config/main
 S|rotate-image-2|https://raw.githubusercontent.com/Emagabe/magabelab-config/main/ads/img-1798852119803.png
 S|rotate-position|bottom
 S|rotate-height|0.3
+S|system-mode|1
