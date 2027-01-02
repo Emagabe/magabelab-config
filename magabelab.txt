@@ -14,7 +14,6 @@ AD|1|*|DISTRICT|https://raw.githubusercontent.com/Emagabe/magabelab-config/main/
 AD|0|*|REGION|https://raw.githubusercontent.com/magabe26/mgb/master/Ads/kadi-ad-banner.gif|#openurl;https://play.google.com/store/apps/details?id=com.magabelab.kadi|1|0.14|bottom
 AD|1|com.magabelab.matokeo.ya.darasa.la.nne,com.magabe.n3cta.matokeo.ya.darasa.la.saba|HISTORY|https://raw.githubusercontent.com/magabe26/mgb/master/Ads/kadi-ad-box.gif|#openurl;https://play.google.com/store/apps/details?id=com.magabelab.kadi|1|0.68|top
 AD|1|com.magabelab.matokeo.ya.darasa.la.nne,com.magabe.n3cta.matokeo.ya.darasa.la.saba|HISTORY|https://raw.githubusercontent.com/magabe26/mgb/master/Ads/tujifunze-sayansi.png|#showGoogleAd|1|0.8|middle
-AD|0|com.magabe.n3cta.matokeo.ya.darasa.la.saba|PSLE|https://raw.githubusercontent.com/magabe26/mgb/master/Ads/vyura-tangazo-v2.gif|#openurl;https://play.google.com/store/apps/details?id=com.magabelab.vyura|1|0.4|bottom
 Q|Make Africa’s Generation Achieve Beyond Expectations. (MAGABE)|Fanya Kizazi cha Afrika Kufikia Mafanikio Zaidi ya Matarajio.
 Q|A CONFIDENT PERSON AVOIDS TWO THINGS IN LIFE: IDLE GOSSIP AND PETTY CONFLICTS, CHOOSING INSTEAD TO CULTIVATE UNDERSTANDING AND FOSTER HARMONY|Epicurus
 Q|THE KEY IS TO KEEP COMPANY ONLY WITH PEOPLE WHO UPLIFT YOU, WHOSE PRESENCE CALLS FORTH YOUR BEST.|Epictetus
