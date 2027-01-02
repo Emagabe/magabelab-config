@@ -57,7 +57,7 @@ L|Kiashiria 8|loader8.gif
 S|data-reset|-
 S|auto-menu-update|-
 S|share-dialog-image|-
-S|utalii|-
+S|utalii|0
 S|system|-
 S|show-splash-screen|0
 S|splash-image-url|-
