@@ -46,7 +46,7 @@ Q|STRONG MINDS DISCUSS IDEAS, AVERAGE MINDS DISCUSS EVENTS, WEAK MINDS DISCUSS P
 Q|AN ESSENTIAL ASPECT OF CREATIVITY IS NOT BEING AFRAID TO FAIL.|Dr. Edwin H. Land
 L|Kiashiria 0|-
 L|Kiashiria 1|loader2.gif
-L|Kiashiria 2|loader3.gif
+L|Mida|loader3.gif
 L|Mtambo|loader4.gif
 L|TikTak|loader5.gif
 L|Mwendo|loader6.gif
