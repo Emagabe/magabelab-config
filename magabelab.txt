@@ -77,11 +77,11 @@ AD|0|com.magabelab.matokeo.ya.darasa.la.nne,com.magabe.n3cta.matokeo.ya.darasa.l
 AD|1|*|SFNA|https://raw.githubusercontent.com/Emagabe/magabelab-config/main/ads/img-1798855385410.png|#openurl;https://play.google.com/store/apps/details?id=com.magabelab.michango|1|0.3|bottom
 AD|1|com.magabe.n3cta.matokeo.ya.darasa.la.saba|PSLE|https://raw.githubusercontent.com/Emagabe/magabelab-config/main/ads/img-1798855627551.png|#openurl;https://https://play.google.com/store/apps/details?id=com.magabelab.kikoba|1|0.4|bottom
 L|Faraja|https://raw.githubusercontent.com/Emagabe/magabelab-config/main/ads/img-1798866209470.gif
-S|loading-featured|https://raw.githubusercontent.com/Emagabe/magabelab-config/main/ads/img-1798866209470.gif
+S|loading-featured|https://raw.githubusercontent.com/Emagabe/magabelab-config/main/ads/img-1798866727501.gif
 S|loading-from|-
 S|loading-until|-
 S|loading-force|0
-S|loading-apps|*
-S|loading-default|-
+S|loading-apps|com.magabelab.matokeo.ya.darasa.la.nne,com.magabe.n3cta.matokeo.ya.darasa.la.saba
+S|loading-default|https://raw.githubusercontent.com/Emagabe/magabelab-config/main/ads/img-1798866727501.gif
 L|Tafadhali subiri|https://raw.githubusercontent.com/Emagabe/magabelab-config/main/ads/img-1798866727501.gif
 L|Please wait|https://raw.githubusercontent.com/Emagabe/magabelab-config/main/ads/img-1798866749648.gif
